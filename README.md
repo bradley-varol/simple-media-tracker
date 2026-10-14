@@ -23,7 +23,6 @@ Search by title, filter by status, and sort by title, by rating or by what you
 finished most recently; a series opens onto its seasons in the same order.
 
 - [Screenshots](#screenshots)
-- [Demo](#demo)
 - [Settings](#settings)
 - [Calendar](#calendar)
 - [Series and seasons](#series-and-seasons)
@@ -44,15 +43,6 @@ Entries | Adding an Entry
 ![](https://github.com/user-attachments/assets/424ac898-dc98-41fa-9ce0-a3e7a1916738)  |  ![](https://github.com/user-attachments/assets/b3ad2623-a4c6-4db3-a5cf-bfd22def2c0d)
 Calendar | Settings
 ![](https://github.com/user-attachments/assets/3034d802-872f-4a02-a58d-97475bb7e21d)  |  ![](https://github.com/user-attachments/assets/78a76a72-6224-4617-9c9a-9424013e6b6e)
-
-
-## Demo
-
-[![Open the demo at media.bradluke.com](https://img.shields.io/badge/Open_the_demo-media.bradluke.com-1f6feb?style=for-the-badge)](https://media.bradluke.com)
-
-A live instance, open to browse as a guest — which is how a visitor sees any
-library with public viewing on. Signing in is for its owner, so nothing there
-can be added or changed, and anything hidden from guests stays hidden.
 
 ## Settings
 
