@@ -1,6 +1,6 @@
 {
   "name": "simple-media-tracker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A minimal, easy to use, self-hosted media tracker for the movies, shows, games, books, anime and manga you've finished. No metadata lookups, no artwork, no recommendations.",
   "license": "MIT",
